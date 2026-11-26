@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T17:28:32.943Z",
+  "updated": "2026-11-26T16:27:51.007Z",
   "source": "mixed (official sites + Wikipedia fallback)",
   "drivers": {
     "slater": {
@@ -104,6 +104,8 @@
     }
   },
   "warnings": [
-    "FRECA: official source failed (fetch failed) — falling back to Wikipedia"
+    "FRECA: official source failed (fetch failed) — falling back to Wikipedia",
+    "FRECA: Wikipedia fallback failed too (Wikipedia fetch failed for 2026_Formula_Regional_European_Championship: HTTP 429)",
+    "F4: Wikipedia fallback failed too (Wikipedia fetch failed for 2026_Italian_F4_Championship: HTTP 429)"
   ]
 }
