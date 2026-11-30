@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T16:27:53.005Z",
+  "updated": "2026-11-30T18:27:33.060Z",
   "warnings": [
     "F2 Yas Marina: timing page unreachable (HTTP 404 fetching https://www.fia.com/events/formula-2-championship/season-2026/yas-marina/eventtiming-information) — skipped"
   ],
@@ -1670,6 +1670,130 @@
                 "lapsExcluded": 2,
                 "gridRank": 7,
                 "gridSize": 21
+              }
+            ]
+          }
+        }
+      },
+      {
+        "event": "Lusail",
+        "slug": "lusail",
+        "sessions": {
+          "sprint": {
+            "label": "Sprint Race",
+            "classification": [
+              {
+                "driverId": "tsolov",
+                "pos": 4,
+                "pts": 5
+              },
+              {
+                "driverId": "mini",
+                "pos": 7,
+                "pts": 2
+              },
+              {
+                "driverId": "dunne",
+                "pos": 5,
+                "pts": 4
+              },
+              {
+                "driverId": "leon",
+                "pos": 3,
+                "pts": 6
+              }
+            ],
+            "pace": [
+              {
+                "driverId": "leon",
+                "avgSeconds": 109.689,
+                "lapsCounted": 23,
+                "lapsExcluded": 0,
+                "gridRank": 4,
+                "gridSize": 22
+              },
+              {
+                "driverId": "tsolov",
+                "avgSeconds": 109.708,
+                "lapsCounted": 23,
+                "lapsExcluded": 0,
+                "gridRank": 5,
+                "gridSize": 22
+              },
+              {
+                "driverId": "dunne",
+                "avgSeconds": 109.766,
+                "lapsCounted": 23,
+                "lapsExcluded": 0,
+                "gridRank": 6,
+                "gridSize": 22
+              },
+              {
+                "driverId": "mini",
+                "avgSeconds": 109.887,
+                "lapsCounted": 23,
+                "lapsExcluded": 0,
+                "gridRank": 8,
+                "gridSize": 22
+              }
+            ]
+          },
+          "feature": {
+            "label": "Feature Race",
+            "classification": [
+              {
+                "driverId": "tsolov",
+                "pos": 6,
+                "pts": 8
+              },
+              {
+                "driverId": "mini",
+                "pos": 5,
+                "pts": 10
+              },
+              {
+                "driverId": "dunne",
+                "pos": 1,
+                "pts": 26
+              },
+              {
+                "driverId": "leon",
+                "pos": 2,
+                "pts": 18
+              }
+            ],
+            "pace": [
+              {
+                "driverId": "mini",
+                "avgSeconds": 105.301,
+                "lapsCounted": 28,
+                "lapsExcluded": 2,
+                "gridRank": 7,
+                "gridSize": 22
+              },
+              {
+                "driverId": "dunne",
+                "avgSeconds": 104.496,
+                "lapsCounted": 28,
+                "lapsExcluded": 2,
+                "gridRank": 2,
+                "gridSize": 22
+              },
+              {
+                "driverId": "leon",
+                "avgSeconds": 104.66,
+                "lapsCounted": 28,
+                "lapsExcluded": 2,
+                "gridRank": 5,
+                "gridSize": 22
+              },
+              {
+                "driverId": "tsolov",
+                "avgSeconds": 105.507,
+                "lapsCounted": 28,
+                "lapsExcluded": 2,
+                "gridRank": 10,
+                "gridSize": 22
               }
             ]
           }

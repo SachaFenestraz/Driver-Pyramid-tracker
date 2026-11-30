@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T16:27:51.007Z",
+  "updated": "2026-11-30T18:27:28.970Z",
   "source": "mixed (official sites + Wikipedia fallback)",
   "drivers": {
     "slater": {
@@ -29,27 +29,27 @@
     },
     "tsolov": {
       "pos": "2nd*",
-      "pts": 200,
+      "pts": 213,
       "series": "2026 FIA F2"
     },
     "camara": {
-      "pos": "1st*",
+      "pos": "3rd*",
       "pts": 207,
       "series": "2026 FIA F2"
     },
     "mini": {
       "pos": "4th*",
-      "pts": 163,
+      "pts": 175,
       "series": "2026 FIA F2"
     },
     "dunne": {
-      "pos": "3rd*",
-      "pts": 189,
+      "pos": "1st*",
+      "pts": 219,
       "series": "2026 FIA F2"
     },
     "leon": {
-      "pos": "6th*",
-      "pts": 133,
+      "pos": "5th*",
+      "pts": 157,
       "series": "2026 FIA F2"
     },
     "olivieri": {
@@ -104,8 +104,6 @@
     }
   },
   "warnings": [
-    "FRECA: official source failed (fetch failed) — falling back to Wikipedia",
-    "FRECA: Wikipedia fallback failed too (Wikipedia fetch failed for 2026_Formula_Regional_European_Championship: HTTP 429)",
-    "F4: Wikipedia fallback failed too (Wikipedia fetch failed for 2026_Italian_F4_Championship: HTTP 429)"
+    "FRECA: official source failed (fetch failed) — falling back to Wikipedia"
   ]
 }
