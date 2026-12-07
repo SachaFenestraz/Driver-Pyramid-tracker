@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:38:45.883Z",
+  "updated": "2026-12-07T18:33:13.051Z",
   "source": "mixed (official sites + Wikipedia fallback)",
   "drivers": {
     "slater": {
@@ -29,7 +29,7 @@
     },
     "tsolov": {
       "pos": "2nd*",
-      "pts": 213,
+      "pts": 220,
       "series": "2026 FIA F2"
     },
     "camara": {
@@ -39,17 +39,17 @@
     },
     "mini": {
       "pos": "4th*",
-      "pts": 175,
+      "pts": 183,
       "series": "2026 FIA F2"
     },
     "dunne": {
       "pos": "1st*",
-      "pts": 219,
+      "pts": 242,
       "series": "2026 FIA F2"
     },
     "leon": {
       "pos": "5th*",
-      "pts": 157,
+      "pts": 168,
       "series": "2026 FIA F2"
     },
     "olivieri": {
