@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:59:27.842Z",
+  "updated": "2026-12-15T00:39:15.827Z",
   "source": "mixed (official sites + Wikipedia fallback)",
   "drivers": {
     "slater": {
@@ -104,6 +104,6 @@
     }
   },
   "warnings": [
-    "FRECA: official source failed (fetch failed) — falling back to Wikipedia"
+    "FRECA: official source \"https://fiafrec.com/standings/\" returned no recognizable table — falling back to Wikipedia"
   ]
 }
